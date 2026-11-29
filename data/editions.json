@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-11-29",
+    "displayDate": "Zondag 29 november 2026",
+    "number": "Editie 304",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 197",
+    "exchangeRate": {
+      "date": "2026-11-29",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.876
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-11-29-suriname-krijgt-er-een-miljardenproject-bij-met-gaswinning-op-zee"
+    ]
+  },
+  {
     "date": "2026-11-28",
     "displayDate": "Zaterdag 28 november 2026",
     "number": "Editie 303",
