@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-11-30",
+    "displayDate": "Maandag 30 november 2026",
+    "number": "Editie 305",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 196",
+    "exchangeRate": {
+      "date": "2026-11-30",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.815
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-11-30-seob-waarschuwt-voor-kwetsbare-economie",
+      "2026-11-30-russia-moves-closer-to-pakistan-raising-concerns-in-india",
+      "2026-11-30-who-chief-urges-us-to-lift-sanctions-on-cuba",
+      "2026-11-30-ruim-200-functionarissen-van-het-vaderlands-front-in-hai-phong-hebben-"
+    ]
+  },
+  {
     "date": "2026-11-29",
     "displayDate": "Zondag 29 november 2026",
     "number": "Editie 304",
