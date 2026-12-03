@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-03",
+    "displayDate": "Donderdag 3 december 2026",
+    "number": "Editie 307",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 195",
+    "exchangeRate": {
+      "date": "2026-12-03",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.479
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-03-jogi-tien-jaar-belastingvrijstelling-multinational-is-discriminerend-t",
+      "2026-12-03-studenten-stellen-surinaamse-wetgeving-niet-gereed-voor-oil-gas",
+      "2026-12-03-why-india-s-data-center-boom-may-deliver-less-economic-value-than-expe",
+      "2026-12-03-yalong-river-hydropower-development-company-ltd-en-huawei-winnen-gezam"
+    ]
+  },
+  {
     "date": "2026-12-02",
     "displayDate": "Woensdag 2 december 2026",
     "number": "Editie 306",
