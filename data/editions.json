@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-04",
+    "displayDate": "Vrijdag 4 december 2026",
+    "number": "Editie 308",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 195",
+    "exchangeRate": {
+      "date": "2026-12-04",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.463
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-04-parmessar-de-toekomst-van-suriname-mag-niet-achter-gesloten-deuren-wor",
+      "2026-12-04-innovatieve-spelers-en-invloedrijke-figuren-uit-de-aec-sector-staan-in"
+    ]
+  },
+  {
     "date": "2026-12-03",
     "displayDate": "Donderdag 3 december 2026",
     "number": "Editie 307",
