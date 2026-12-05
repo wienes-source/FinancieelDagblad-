@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-05",
+    "displayDate": "Zaterdag 5 december 2026",
+    "number": "Editie 309",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 195",
+    "exchangeRate": {
+      "date": "2026-12-04",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.439
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-05-cloud-expo-2026-waarmee-moet-jouw-organisatie-vandaag-nog-beginnen"
+    ]
+  },
+  {
     "date": "2026-12-04",
     "displayDate": "Vrijdag 4 december 2026",
     "number": "Editie 308",
