@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-12",
+    "displayDate": "Zaterdag 12 december 2026",
+    "number": "Editie 314",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 196",
+    "exchangeRate": {
+      "date": "2026-12-11",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.638
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-12-joeloemsingh-china-zou-twee-jaar-lang-medische-specialisten-op-eigen-k",
+      "2026-12-12-haskoning-tekent-contract-met-twinit-voor-ai-engineering"
+    ]
+  },
+  {
     "date": "2026-12-11",
     "displayDate": "Vrijdag 11 december 2026",
     "number": "Editie 313",
