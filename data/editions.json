@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-13",
+    "displayDate": "Zondag 13 december 2026",
+    "number": "Editie 315",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 196",
+    "exchangeRate": {
+      "date": "2026-12-11",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.634
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-13-was-suriname-werkelijk-een-financi-le-last-voor-nederland",
+      "2026-12-13-joeloemsingh-china-zou-twee-jaar-lang-medische-specialisten-op-eigen-k",
+      "2026-12-13-ctac-group-lanceert-ai-adviesdienst"
+    ]
+  },
+  {
     "date": "2026-12-12",
     "displayDate": "Zaterdag 12 december 2026",
     "number": "Editie 314",
