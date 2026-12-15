@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-15",
+    "displayDate": "Dinsdag 15 december 2026",
+    "number": "Editie 317",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 195",
+    "exchangeRate": {
+      "date": "2026-12-14",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.457
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-15-was-suriname-werkelijk-een-financi-le-last-voor-nederland",
+      "2026-12-15-meer-dan-280-vluchten-van-indigo-geannuleerd-na-cloudstoring-microsoft",
+      "2026-12-15-ai-agents-vormen-nu-al-de-grootste-compliance-uitdaging"
+    ]
+  },
+  {
     "date": "2026-12-14",
     "displayDate": "Maandag 14 december 2026",
     "number": "Editie 316",
