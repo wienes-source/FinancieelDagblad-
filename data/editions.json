@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-16",
+    "displayDate": "Woensdag 16 december 2026",
+    "number": "Editie 318",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 194",
+    "exchangeRate": {
+      "date": "2026-12-15",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.381
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-16-exxon-hits-1-1-million-bpd-in-guyana-but-its-newest-block-is-in-limbo",
+      "2026-12-16-meer-dan-280-vluchten-van-indigo-geannuleerd-na-cloudstoring-microsoft",
+      "2026-12-16-ctac-group-lanceert-business-innovation-by-ai-eerst-de-businesscase-da"
+    ]
+  },
+  {
     "date": "2026-12-15",
     "displayDate": "Dinsdag 15 december 2026",
     "number": "Editie 317",
