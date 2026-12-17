@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-17",
+    "displayDate": "Donderdag 17 december 2026",
+    "number": "Editie 319",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD niet beschikbaar",
+    "exchangeRate": null,
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-17-jean-jacques-kroesbergen-dell-over-verantwoorde-ai-opschaling"
+    ]
+  },
+  {
     "date": "2026-12-16",
     "displayDate": "Woensdag 16 december 2026",
     "number": "Editie 318",
