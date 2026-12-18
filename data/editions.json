@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-18",
+    "displayDate": "Vrijdag 18 december 2026",
+    "number": "Editie 320",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 193",
+    "exchangeRate": {
+      "date": "2026-12-17",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.176
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-18-dick-schoof-op-btg-event-europa-moet-zelfbewuste-koers-bepalen"
+    ]
+  },
+  {
     "date": "2026-12-17",
     "displayDate": "Donderdag 17 december 2026",
     "number": "Editie 319",
