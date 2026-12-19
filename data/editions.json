@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-19",
+    "displayDate": "Zaterdag 19 december 2026",
+    "number": "Editie 321",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 193",
+    "exchangeRate": {
+      "date": "2026-12-18",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.147
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-19-teams-visit-2-poultry-farms",
+      "2026-12-19-agentic-commerce-de-kunst-van-het-gekozen-worden"
+    ]
+  },
+  {
     "date": "2026-12-18",
     "displayDate": "Vrijdag 18 december 2026",
     "number": "Editie 320",
