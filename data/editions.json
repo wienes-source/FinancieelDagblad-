@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-21",
+    "displayDate": "Maandag 21 december 2026",
+    "number": "Editie 323",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 193",
+    "exchangeRate": {
+      "date": "2026-12-21",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 40.064
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-21-suriname-krijgt-gas-en-gaat-het-ook-zelf-gebruiken",
+      "2026-12-21-simons-essential-medicines-must-not-be-left-to-the-free-market",
+      "2026-12-21-vs-willen-dat-chipbedrijven-naar-china-gesmokkelde-ai-chips-onklaar-ma"
+    ]
+  },
+  {
     "date": "2026-12-20",
     "displayDate": "Zondag 20 december 2026",
     "number": "Editie 322",
