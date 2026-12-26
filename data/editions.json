@@ -1,5 +1,25 @@
 [
   {
+    "date": "2026-12-26",
+    "displayDate": "Zaterdag 26 december 2026",
+    "number": "Editie 328",
+    "year": "Jaargang 1",
+    "priceEur": "€ 4,80",
+    "priceSrd": "SRD 192",
+    "exchangeRate": {
+      "date": "2026-12-24",
+      "base": "EUR",
+      "quote": "SRD",
+      "rate": 39.922
+    },
+    "label": "Dagelijkse editie",
+    "summary": "Actueel financieel en economisch nieuws uit Suriname en de regio.",
+    "articleIds": [
+      "2026-12-26-seob-wil-anti-corruptiecontrole-v-r-verwachte-stijging-staatsinkomsten",
+      "2026-12-26-silicon-valley-betaalt-heksen-en-astrologen-ook-bij-openai-en-meta"
+    ]
+  },
+  {
     "date": "2026-12-25",
     "displayDate": "Vrijdag 25 december 2026",
     "number": "Editie 327",
